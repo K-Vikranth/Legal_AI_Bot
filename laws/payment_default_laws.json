@@ -1,0 +1,14 @@
+{
+  "laws": [
+    {
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 73",
+      "description": "Compensation for loss or damage caused by breach of contract."
+    },
+    {
+      "act": "Negotiable Instruments Act, 1881",
+      "section": "Section 138",
+      "description": "Dishonour of cheque for insufficiency of funds."
+    }
+  ]
+}

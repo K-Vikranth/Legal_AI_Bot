@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    padding: 30px;
+}
+
+input, textarea, select {
+    display: block;
+    margin-bottom: 10px;
+    width: 400px;
+    padding: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+pre {
+    margin-top: 20px;
+    background: #f4f4f4;
+    padding: 15px;
+}

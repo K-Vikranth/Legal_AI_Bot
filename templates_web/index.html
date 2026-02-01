@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Legal Draft AI</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+<h2>AI Legal Draft Generator</h2>
+
+<input id="party1_name" placeholder="Party 1 Name">
+<input id="party1_address" placeholder="Party 1 Address">
+<input id="party2_name" placeholder="Party 2 Name">
+<input id="party2_address" placeholder="Party 2 Address">
+
+<select id="dispute">
+    <option value="payment_default">Payment Default</option>
+    <option value="contract_breach">Contract Breach</option>
+    <option value="employment_dispute">Employment Dispute</option>
+    <option value="ip_violation">IP Violation</option>
+</select>
+
+<textarea id="issue" placeholder="Describe issue"></textarea>
+
+<button onclick="generateDraft()">Generate Draft</button>
+
+<pre id="output"></pre>
+
+<script src="../static/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,28 @@
+LEGAL NOTICE
+
+To,
+{party2_name}
+{party2_address}
+
+From,
+{party1_name}
+{party1_address}
+
+Subject: Legal Notice regarding {dispute_type}
+
+Dear Sir/Madam,
+
+Under the instructions of my client {party1_name}, I hereby serve you with the present legal notice.
+
+It is stated that {dispute_description}.
+
+As per applicable laws including {applicable_laws}, you are liable for the above-mentioned acts.
+
+Therefore, you are hereby called upon to resolve the matter within 15 days from the receipt of this notice, failing which my client will initiate appropriate legal proceedings at your risk, cost, and consequences.
+
+This notice is sent without prejudice to my client’s rights.
+
+Sincerely,
+Legal Counsel
+
+
